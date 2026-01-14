@@ -2,10 +2,12 @@
 .kotlin
 .gradle
 **/build/
+/build
 xcuserdata
 !src/**/build/
 local.properties
 .idea
+.idea/
 .DS_Store
 captures
 .externalNativeBuild
@@ -17,3 +19,8 @@ captures
 !*.xcworkspace/contents.xcworkspacedata
 **/xcshareddata/WorkspaceSettings.xcsettings
 node_modules/
+
+# Logs
+*.log
+
+/captures
