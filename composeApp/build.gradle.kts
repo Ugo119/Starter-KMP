@@ -70,8 +70,8 @@ android {
 
     defaultConfig {
         applicationId = "com.ugo.starterapp"
-        minSdk = 24
-        targetSdk = 36
+        minSdk = libs.versions.projectMinSdkVersion.get().toInt()
+        targetSdk = libs.versions.projectTargetSdkVersion.get().toInt()
         versionCode = 1
         versionName = "1.0"
     }

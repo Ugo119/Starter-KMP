@@ -37,6 +37,38 @@ tasks {
 
 gradlePlugin {
     plugins {
+        register("androidApplication") {
+            id = "com.ugo.convention.android.application"
+            implementationClass = "AndroidApplicationConventionPlugin"
+        }
+        register("androidApplicationCompose") {
+            id = "com.ugo.convention.android.application.compose"
+            implementationClass = "AndroidApplicationComposeConventionPlugin"
+        }
+        register("cmpApplication") {
+            id = "com.ugo.convention.cmp.application"
+            implementationClass = "CmpApplicationConventionPlugin"
+        }
+        register("buildKonfig") {
+            id = "com.ugo.convention.buildkonfig"
+            implementationClass = "BuildKonfigConventionPlugin"
+        }
+        register("kmpLibrary") {
+            id = "com.ugo.convention.kmp.library"
+            implementationClass = "KmpLibraryConventionPlugin"
+        }
+        register("cmpLibrary") {
+            id = "com.ugo.convention.cmp.library"
+            implementationClass = "CmpLibraryConventionPlugin"
+        }
+        register("cmpFeature") {
+            id = "com.ugo.convention.cmp.feature"
+            implementationClass = "CmpFeatureConventionPlugin"
+        }
+        register("room") {
+            id = "com.ugo.convention.room"
+            implementationClass = "RoomConventionPlugin"
+        }
 
     }
 }
