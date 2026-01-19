@@ -2,6 +2,7 @@ rootProject.name = "starterapp"
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
 pluginManagement {
+    includeBuild("build-logic")
     repositories {
         google {
             mavenContent {
@@ -33,3 +34,9 @@ plugins {
 }
 
 include(":composeApp")
+include(":core:data")
+include(":core:designsystem")
+include(":core:domain")
+include(":core:presentation")
+include(":feature:auth:domain")
+include(":feature:auth:presentation")
