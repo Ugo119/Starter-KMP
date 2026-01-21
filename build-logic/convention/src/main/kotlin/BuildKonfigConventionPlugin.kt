@@ -20,8 +20,18 @@ class BuildKonfigConventionPlugin: Plugin<Project> {
                         gradleLocalProperties(rootDir, rootProject.providers)
                             .getProperty("API_KEY")
                             ?: throw IllegalStateException("API_KEY not found in local.properties file")
+                    val baseUrlDebug =
+                        gradleLocalProperties(rootDir, rootProject.providers)
+                            .getProperty("BASE_URL_DEBUG")
+                            ?: throw IllegalStateException("BASE_URL_DEBUG not set")
+                    val baseUrlProd =
+                        gradleLocalProperties(rootDir, rootProject.providers)
+                            .getProperty("BASE_URL_PROD")
+                            ?: throw IllegalStateException("BASE_URL_PROD not set")
 
                     buildConfigField(FieldSpec.Type.STRING, "API_KEY", apiKey)
+                    buildConfigField(FieldSpec.Type.STRING, "BASE_URL_DEBUG", baseUrlDebug)
+                    buildConfigField(FieldSpec.Type.STRING, "BASE_URL_PROD", baseUrlProd)
                 }
             }
         }

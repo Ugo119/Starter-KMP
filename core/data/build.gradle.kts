@@ -11,6 +11,8 @@ kotlin {
                 implementation(libs.kotlin.stdlib)
                 // Add KMP dependencies here
                 implementation(projects.core.domain)
+                implementation(libs.bundles.ktor.common)
+                implementation(libs.touchlab.kermit)
             }
         }
 
