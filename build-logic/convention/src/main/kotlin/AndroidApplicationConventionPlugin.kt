@@ -13,7 +13,7 @@ class AndroidApplicationConventionPlugin: Plugin<Project> {
             }
 
             extensions.configure<ApplicationExtension> {
-                namespace = "com.plcoding.chirp"
+                namespace = "com.ugo.starterapp"
 
 
                 defaultConfig {
